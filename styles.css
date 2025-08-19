@@ -1,0 +1,32 @@
+.title{
+    text-align: center;
+    font-size: 50px;
+}
+.button-container{
+    display: flex;
+    justify-content: center;
+}
+.main-grid{
+    display: flex;
+    flex-wrap: wrap;
+    height: 960px;
+    width: 960px;
+
+
+
+
+
+}
+.paint-square{
+    border-style: solid;
+    border-color: black;
+    border-width: 1px;
+    box-sizing: border-box;
+}
+.main-grid-container{
+    display: flex;
+    justify-content: center;
+
+
+
+}
